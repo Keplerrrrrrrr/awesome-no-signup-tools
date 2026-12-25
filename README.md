@@ -175,6 +175,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [SimpleLedger Texas Justice Court Deadline Calculator](https://simpleledger-guides.pages.dev/kit-tools/texas-justice-court-deadline-calculator/) | Works out the answer, post-judgment motion and appeal dates for a Texas justice court case under TRCP 500-507, in the browser with no sign-up |
 | [LittleTool](https://littletool.com/) | Free browser-local tools for fiction and web serial authors - prose revision, word count, AO3 formatting, LitRPG calculators and name generators, no sign-up |
 | [efifi](https://efifi.com/) | Compare 2026 US after-tax yields of ETFs, T-bills and savings by state, income and filing status, no sign-up |
+| [RedactMint](https://redactmint.pages.dev/) | Redact emails, API keys, JWTs, credit cards, SSNs, logs and CSVs before pasting into ChatGPT or Claude, with local reversible restore - 100% in-browser, zero uploads, no sign-up |
 
 ## Related Lists
 
