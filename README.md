@@ -2,17 +2,17 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-139)]()
+[![Entries](https://img.shields.io/badge/entries-142)]()
 
-> No sign-up tools: 139 online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 142 online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 139 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 142 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
-- [Edit and Create](#edit-and-create) (26)
+- [Edit and Create](#edit-and-create) (27)
 - [Convert and Fix](#convert-and-fix) (21)
-- [Quick Utilities](#quick-utilities) (92)
+- [Quick Utilities](#quick-utilities) (94)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -47,6 +47,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Bingo Print Kit](https://www.bingoprintkit.com/) | Free custom bingo card generator for words or pictures with printable US Letter and A4 PDF export, no sign-up |
 | [Tablefern](https://tablefern.com/) | Free wedding seating chart planner with round, long and head tables, keep-apart rules, Excel/CSV import and printable charts and place cards, no sign-up, guest list stays in the browser |
 | [PolicyMint](https://policymint.pages.dev/) | Generate GDPR/CCPA privacy policies, terms of service, cookie notices and GDPR DPAs locally in the browser with HTML, Markdown and PDF export, no sign-up |
+| [CutPath Stencil Maker](https://rel8ble.github.io/cutpath/stencil-svg-for-cricut/) | Type text or drop a picture, adds the bridges that hold loose middles in place and saves an SVG or DXF in inches, free with no sign-up |
 
 ## Convert and Fix
 | Tool | What it does |
@@ -168,6 +169,10 @@ Everyone hates creating an account just to convert a file or remove a background
 | [PokerEFX](https://pokerefx.com/en/) | Free tournament poker study tools: preflop and push/fold charts, hand simulator, replayer, and equity, ICM and pot odds calculators, no sign-up, no real-money play |
 | [Filz Online File Uploader](https://filz.io/file-upload) | Upload files or folders and get a shareable link, with up to 50 MB total for guests and links that expire after 72 hours |
 | [Stripe Fee Calculator](https://plandalf.com/tools/stripe-fee-calculator) | Shows the Stripe fee and effective rate for a payment, or what to charge to receive a set amount, in six regions |
+| [True Cost Calculator](https://isitworthbuying.org/tools/true-cost-calculator/) | Compare sticker price, shipping, checkout upsells, annual fees, return-shipping risk, and 3-year ownership costs against retail alternatives in the browser, no sign-up |
+
+| [TikTok Shop Fee Calculator](https://tiktok-shop-fee-calculator.pages.dev/) | Free US TikTok Shop fee calculator: 6% referral fee (5% fine jewelry/pre-owned) on item price plus buyer-paid shipping, creator commission, payout, profit and break-even per sale. No sign-up. Disclosure: I maintain this tool. |
+| [SimpleLedger Texas Justice Court Deadline Calculator](https://simpleledger-guides.pages.dev/kit-tools/texas-justice-court-deadline-calculator/) | Works out the answer, post-judgment motion and appeal dates for a Texas justice court case under TRCP 500-507, in the browser with no sign-up |
 | [LittleTool](https://littletool.com/) | Free browser-local tools for fiction and web serial authors - prose revision, word count, AO3 formatting, LitRPG calculators and name generators, no sign-up |
 | [efifi](https://efifi.com/) | Compare 2026 US after-tax yields of ETFs, T-bills and savings by state, income and filing status, no sign-up |
 ## Related Lists
