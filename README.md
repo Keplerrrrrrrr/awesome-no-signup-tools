@@ -178,6 +178,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [efifi](https://efifi.com/) | Compare 2026 US after-tax yields of ETFs, T-bills and savings by state, income and filing status, no sign-up |
 | [RedactMint](https://redactmint.pages.dev/) | Redact emails, API keys, JWTs, credit cards, SSNs, logs and CSVs before pasting into ChatGPT or Claude, with local reversible restore - 100% in-browser, zero uploads, no sign-up |
 | [BuildingPermitAgent](https://buildingpermitagent.com/) | Plan review comment response template and a CSV checker that finds blank replies before a building permit resubmittal, no sign-up |
+| [QueryMint](https://querymint.pages.dev/) | Analyze Google Search Console, Ahrefs, Semrush or Bing CSV exports for keyword cannibalization, striking-distance CTR wins and topic clusters with CSV & Markdown fix plans - 100% in-browser, zero uploads, no sign-up |
 
 ## Related Lists
 
