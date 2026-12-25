@@ -46,6 +46,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [OnionSketch](https://onionsketch.com/) | Free 2D hand-drawn animation maker in the browser with onion skin and GIF or MP4 export, no account needed |
 | [Bingo Print Kit](https://www.bingoprintkit.com/) | Free custom bingo card generator for words or pictures with printable US Letter and A4 PDF export, no sign-up |
 | [Tablefern](https://tablefern.com/) | Free wedding seating chart planner with round, long and head tables, keep-apart rules, Excel/CSV import and printable charts and place cards, no sign-up, guest list stays in the browser |
+| [PolicyMint](https://policymint.pages.dev/) | Generate GDPR/CCPA privacy policies, terms of service, cookie notices and GDPR DPAs locally in the browser with HTML, Markdown and PDF export, no sign-up |
 | [CutPath Stencil Maker](https://rel8ble.github.io/cutpath/stencil-svg-for-cricut/) | Type text or drop a picture, adds the bridges that hold loose middles in place and saves an SVG or DXF in inches, free with no sign-up |
 
 ## Convert and Fix
